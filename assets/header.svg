@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F1A"/>
+      <stop offset="55%" stop-color="#111829"/>
+      <stop offset="100%" stop-color="#0C111E"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 60) rotate(20) scale(440 220)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 220) rotate(-12) scale(420 200)">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="0" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base Canvas -->
+  <rect x="1" y="1" width="1198" height="278" rx="22" fill="url(#bg)" stroke="url(#border)" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="278" rx="22" fill="url(#glow1)"/>
+  <rect x="1" y="1" width="1198" height="278" rx="22" fill="url(#glow2)"/>
+
+  <!-- Subtle Studio Grid Dots -->
+  <g opacity="0.16" fill="#94A3B8">
+    <circle cx="960" cy="48" r="1.5"/><circle cx="990" cy="48" r="1.5"/><circle cx="1020" cy="48" r="1.5"/><circle cx="1050" cy="48" r="1.5"/><circle cx="1080" cy="48" r="1.5"/><circle cx="1110" cy="48" r="1.5"/><circle cx="1140" cy="48" r="1.5"/>
+    <circle cx="960" cy="76" r="1.5"/><circle cx="990" cy="76" r="1.5"/><circle cx="1020" cy="76" r="1.5"/><circle cx="1050" cy="76" r="1.5"/><circle cx="1080" cy="76" r="1.5"/><circle cx="1110" cy="76" r="1.5"/><circle cx="1140" cy="76" r="1.5"/>
+    <circle cx="960" cy="104" r="1.5"/><circle cx="990" cy="104" r="1.5"/><circle cx="1020" cy="104" r="1.5"/><circle cx="1050" cy="104" r="1.5"/><circle cx="1080" cy="104" r="1.5"/><circle cx="1110" cy="104" r="1.5"/><circle cx="1140" cy="104" r="1.5"/>
+    <circle cx="960" cy="132" r="1.5"/><circle cx="990" cy="132" r="1.5"/><circle cx="1020" cy="132" r="1.5"/><circle cx="1050" cy="132" r="1.5"/><circle cx="1080" cy="132" r="1.5"/><circle cx="1110" cy="132" r="1.5"/><circle cx="1140" cy="132" r="1.5"/>
+  </g>
+
+  <!-- Window Traffic Lights Accent -->
+  <circle cx="56" cy="44" r="6" fill="#FF5F56" opacity="0.9"/>
+  <circle cx="76" cy="44" r="6" fill="#FFBD2E" opacity="0.9"/>
+  <circle cx="96" cy="44" r="6" fill="#27C93F" opacity="0.9"/>
+  <text x="116" y="49" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'SF Mono', Menlo, monospace" font-size="13" font-weight="500">~/csmunozgonzalez</text>
+
+  <!-- Main Heading -->
+  <text x="52" y="128" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1.2">
+    Cristian Muñoz González
+  </text>
+
+  <!-- Subtitle -->
+  <text x="54" y="168" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="500">
+    From idea to shipped product with AI · Founder of mi-negocio.co · macOS &amp; Open Source
+  </text>
+
+  <!-- Gradient Accent Divider -->
+  <rect x="54" y="192" width="210" height="3.5" rx="1.75" fill="url(#accent)"/>
+
+  <!-- Feature Pills -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">
+    <rect x="54" y="216" width="176" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <text x="142" y="237" text-anchor="middle" fill="#E2E8F0">macOS / SwiftUI / AppKit</text>
+
+    <rect x="242" y="216" width="166" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <text x="325" y="237" text-anchor="middle" fill="#E2E8F0">AI-First Product Builder</text>
+
+    <rect x="420" y="216" width="164" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <text x="502" y="237" text-anchor="middle" fill="#E2E8F0">Founder · mi-negocio.co</text>
+
+    <rect x="596" y="216" width="128" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <text x="660" y="237" text-anchor="middle" fill="#E2E8F0">Colombia</text>
+  </g>
+</svg>
