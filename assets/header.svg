@@ -50,7 +50,7 @@
 
   <!-- Subtitle -->
   <text x="54" y="168" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="500">
-    From idea to shipped product with AI · Founder of mi-negocio.co · macOS &amp; Open Source
+    From idea to shipped product with AI · Creator of Soursop OS &amp; TouchBar Studio · Founder of mi-negocio.co
   </text>
 
   <!-- Gradient Accent Divider -->
@@ -62,7 +62,7 @@
     <text x="142" y="237" text-anchor="middle" fill="#E2E8F0">macOS / SwiftUI / AppKit</text>
 
     <rect x="242" y="216" width="166" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.14"/>
-    <text x="325" y="237" text-anchor="middle" fill="#E2E8F0">AI-First Product Builder</text>
+    <text x="325" y="237" text-anchor="middle" fill="#E2E8F0">Creator · Soursop OS</text>
 
     <rect x="420" y="216" width="164" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.14"/>
     <text x="502" y="237" text-anchor="middle" fill="#E2E8F0">Founder · mi-negocio.co</text>

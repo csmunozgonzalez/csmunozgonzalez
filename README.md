@@ -5,8 +5,11 @@
   <br/>
 
   <p>
+    <a href="https://soursop-ia.com">
+      <img src="https://img.shields.io/badge/Soursop_OS-soursop--ia.com-6366F1?style=for-the-badge&logo=sparkles&logoColor=white" alt="Soursop OS" />
+    </a>
     <a href="https://mi-negocio.co">
-      <img src="https://img.shields.io/badge/Website-mi--negocio.co-007AFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+      <img src="https://img.shields.io/badge/Mi_Negocio-mi--negocio.co-007AFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Mi Negocio" />
     </a>
     <a href="https://www.linkedin.com/in/cristian-mu%C3%B1oz-gonz%C3%A1lez/">
       <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -24,10 +27,20 @@
 
 ### 👋 About Me
 
-- 🚀 **Founder of [mi-negocio.co](https://mi-negocio.co)** (*Mi Negocio Colombia*) — turning ideas into real, shipped digital products with the help of AI.
+- 🧠 **Creator of [Soursop OS](https://soursop-ia.com)** — a multi-model AI operating system acting as a 24/7 virtual CFO/COO connecting business finance (*Soursop Finance*), sales, inventory, and operations.
+- 🚀 **Founder of [mi-negocio.co](https://mi-negocio.co)** (*Mi Negocio Colombia*) — customer loyalty & merchant platform powered by Apple Wallet / Google Wallet digital passes and AI automation.
 - 🍎 **Creator of [TouchBar Studio](https://github.com/csmunozgonzalez/touchbar-studio)** — a 100% native, open-source macOS control center for the MacBook Pro Touch Bar built in pure SwiftUI & AppKit.
-- ⚡ Focused on **fast, lightweight, zero-bloat software**, clean Apple-grade UI, and practical AI-assisted engineering workflows.
-- 🇨🇴 Based in **Colombia** — building in English & Spanish.
+- 🇨🇴 Based in **Colombia** — taking ideas from zero to shipped products in English & Spanish.
+
+---
+
+### 🚀 Products & Ventures
+
+| Product | Role | What It Does | Access |
+|---|---|---|---|
+| **[Soursop OS](https://soursop-ia.com)** | **Creator** | Multi-model AI Business OS (virtual CFO/COO) with *Soursop Finance*, cash-flow automation, sales & operations intelligence. | [Live Product ↗](https://soursop-ia.com) · *Private Repo* |
+| **[Mi Negocio](https://mi-negocio.co)** | **Founder** | Digital loyalty & merchant CRM platform with native Apple Wallet & Google Wallet passes and AI workflows. | [Live Product ↗](https://mi-negocio.co) · *Private Repo* |
+| **[TouchBar Studio](https://github.com/csmunozgonzalez/touchbar-studio)** | **Creator** | Native macOS Touch Bar studio with sculpted keycaps, 3-in-1 brightness, 6 mini-apps, idle animations & bilingual EN/ES UI. | [Open Source (GPLv3) ↗](https://github.com/csmunozgonzalez/touchbar-studio) |
 
 ---
 
@@ -42,7 +55,7 @@
   <br/>
 
   <p>
-    <a href="https://github.com/csmunozgonzalez/touchbar-studio"><strong>TouchBar Studio</strong></a> — Native SwiftUI + AppKit Touch Bar customization studio for macOS 14+ (Apple Silicon &amp; Intel, English &amp; Spanish, GPLv3).
+    <a href="https://github.com/csmunozgonzalez/touchbar-studio"><strong>TouchBar Studio</strong></a> — Native SwiftUI + AppKit Touch Bar customization studio for macOS 14+ (Universal Apple Silicon &amp; Intel, English &amp; Spanish, GPLv3).
   </p>
 
   <p>
@@ -69,9 +82,9 @@
   <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
   <img src="https://img.shields.io/badge/SwiftUI-007AFF?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI" />
   <img src="https://img.shields.io/badge/macOS_AppKit-111111?style=flat-square&logo=apple&logoColor=white" alt="macOS AppKit" />
-  <img src="https://img.shields.io/badge/Web_Apps-0EA5E9?style=flat-square&logo=html5&logoColor=white" alt="Web Apps" />
-  <img src="https://img.shields.io/badge/AI_Engineering-6366F1?style=flat-square&logo=sparkles&logoColor=white" alt="AI Engineering" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Multi--Model_AI-6366F1?style=flat-square&logo=sparkles&logoColor=white" alt="Multi-Model AI" />
+  <img src="https://img.shields.io/badge/Web_Platforms-0EA5E9?style=flat-square&logo=html5&logoColor=white" alt="Web Platforms" />
+  <img src="https://img.shields.io/badge/Apple_%26_Google_Wallet-18181B?style=flat-square&logo=apple&logoColor=white" alt="Apple & Google Wallet" />
   <img src="https://img.shields.io/badge/Open_Source-22C55E?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="Open Source" />
 </p>
 
@@ -82,5 +95,5 @@
   &nbsp;
   <img src="https://img.shields.io/github/stars/csmunozgonzalez?affiliations=OWNER&style=flat-square&color=FFB340&label=Total%20Stars" alt="Total Stars" />
   <br/><br/>
-  <sub>Always open to collaborating on native macOS tools, AI-powered products, and open-source software.</sub>
+  <sub>Always open to collaborating on AI systems, native macOS tools, and open-source software.</sub>
 </div>
