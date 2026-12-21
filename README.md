@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/header.svg" alt="Cristian Muñoz González — Software Engineer & Product Builder" width="100%" />
+  <img src="assets/header.svg" alt="Cristian Muñoz González — Software Engineer, AI Systems Builder & Technical Consultant" width="100%" />
 
   <br/>
   <br/>
@@ -25,13 +25,21 @@
 
 ---
 
-### 👨‍💻 Software Engineer & Builder
+### 👨‍💻 Software Engineer & AI Systems Builder
 
-I'm a **Software Engineer** based in **Colombia** focused on turning complex ideas into fast, native, production-ready software — across **macOS apps**, **full-stack web platforms**, **multi-model AI systems**, and **developer automation**.
+I'm a **Software Engineer**, **AI Systems Builder**, and **Technical Consultant** based in **Colombia** — designing and shipping production software across **multi-model AI architectures**, **native macOS apps**, **full-stack web platforms**, and **operational automation**.
 
-- 🏗️ **30+ repositories & shipped systems** spanning native Apple platforms, SaaS backends, AI agent workflows, digital wallet integrations, and internal tooling (most commercial repositories remain private).
-- 🍎 Passionate about **Apple-grade native UX**, zero-bloat architecture, automated testing, and software that feels effortless on real hardware.
-- 🌍 Building and collaborating in **English & Spanish**.
+- 🏗️ **30+ repositories & shipped systems** spanning autonomous AI workflows, native Apple software, SaaS backends, digital wallet integrations, and internal tooling (most commercial repositories remain private).
+- 🍎 Obsessed with **Apple-grade native UX**, clean zero-bloat architecture, automated testing, and reliable systems built for real-world production.
+- 🌍 Engineering & advising in **English & Spanish**.
+
+---
+
+### 🧠 AI Systems & Technical Consulting
+
+- **Multi-Model AI & Agentic Systems:** Designing and deploying autonomous agents, multi-model orchestration, and business copilots connected to live operational data (finance, CRM, sales, inventory).
+- **Production AI Integration:** Embedding LLMs and automation cleanly inside real web products, APIs, and internal tools — focused on reliability, privacy, and measurable operational impact rather than fragile demos.
+- **Technical Advisory & Architecture:** Partnering with founders and engineering teams on software architecture, workflow automation, and scaling early prototypes into dependable production systems.
 
 ---
 
@@ -100,5 +108,5 @@ I'm a **Software Engineer** based in **Colombia** focused on turning complex ide
   &nbsp;
   <img src="https://img.shields.io/github/stars/csmunozgonzalez?affiliations=OWNER&style=flat-square&color=FFB340&label=Total%20Stars" alt="Total Stars" />
   <br/><br/>
-  <sub>Open to collaborating on native macOS tools, AI engineering systems, and impactful open-source software.</sub>
+  <sub>Building native macOS tools, production AI systems, and impactful open-source software.</sub>
 </div>
