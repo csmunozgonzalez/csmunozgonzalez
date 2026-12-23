@@ -43,10 +43,11 @@ I'm a **Software Engineer**, **AI Systems Builder**, and **Technical Consultant*
 
 ---
 
-### 🚀 Selected Highlights *(3 of 30+ projects)*
+### 🚀 Selected Highlights *(4 of 30+ projects)*
 
 | Project | Role | Engineering Focus | Access |
 |---|---|---|---|
+| **[Ordivo](https://github.com/csmunozgonzalez/ordivo)** | **Creator** | Local-first native macOS file organizer built in SwiftUI + AppKit with 0-token on-device ML, Apple Vision OCR, Core ML SFace face recognition, SHA-256 Undo, and a built-in Swift MCP server. | [Open Source (GPLv3) ↗](https://github.com/csmunozgonzalez/ordivo) |
 | **[TouchBar Studio](https://github.com/csmunozgonzalez/touchbar-studio)** | **Creator** | Native SwiftUI + AppKit macOS Touch Bar control center (`DFRFoundation`, CoreAudio, `AXUIElement`, Core Graphics, Universal binary, automated Swift tests). | [Open Source (GPLv3) ↗](https://github.com/csmunozgonzalez/touchbar-studio) |
 | **[Soursop OS](https://soursop-ia.com)** | **Creator** | Multi-model AI Business OS & virtual CFO/COO connecting *Soursop Finance*, sales, inventory, and autonomous operational workflows. | [Live Product ↗](https://soursop-ia.com) · *Private Repo* |
 | **[Mi Negocio](https://mi-negocio.co)** | **Founder & Engineer** | Customer loyalty & merchant CRM platform with native Apple Wallet / Google Wallet `.pkpass` passes and AI-assisted automation. | [Live Product ↗](https://mi-negocio.co) · *Private Repo* |
@@ -55,35 +56,34 @@ I'm a **Software Engineer**, **AI Systems Builder**, and **Technical Consultant*
 
 ---
 
-### ✨ Featured Open-Source Release
+### ✨ Featured Open-Source Releases
 
-<div align="center">
-  <a href="https://github.com/csmunozgonzalez/touchbar-studio">
-    <img src="https://raw.githubusercontent.com/csmunozgonzalez/touchbar-studio/main/docs/assets/social-preview.png" alt="TouchBar Studio — Native macOS Touch Bar Control Center" width="92%" />
-  </a>
-
-  <br/>
-  <br/>
-
-  <p>
-    <a href="https://github.com/csmunozgonzalez/touchbar-studio"><strong>TouchBar Studio</strong></a> — Featured in <a href="https://github.com/jaywcjlove/awesome-mac">awesome-mac</a> &amp; <a href="https://github.com/jaywcjlove/awesome-swift-macos-apps">awesome-swift-macos-apps</a>. Native SwiftUI + AppKit studio for macOS 14+ (Universal Apple Silicon &amp; Intel, EN/ES, GPLv3).
-  </p>
-
-  <p>
-    <a href="https://github.com/csmunozgonzalez/touchbar-studio/stargazers">
-      <img src="https://img.shields.io/github/stars/csmunozgonzalez/touchbar-studio?style=flat-square&color=FFB340&label=Stars" alt="TouchBar Studio Stars" />
-    </a>
-    <a href="https://github.com/csmunozgonzalez/touchbar-studio/releases/latest">
-      <img src="https://img.shields.io/github/v/release/csmunozgonzalez/touchbar-studio?style=flat-square&color=007AFF&label=Latest%20Release" alt="Latest Release" />
-    </a>
-    <a href="https://github.com/csmunozgonzalez/touchbar-studio/releases">
-      <img src="https://img.shields.io/github/downloads/csmunozgonzalez/touchbar-studio/total?style=flat-square&color=34C759&label=Downloads" alt="Downloads" />
-    </a>
-    <a href="https://github.com/csmunozgonzalez/touchbar-studio/blob/main/LICENSE">
-      <img src="https://img.shields.io/badge/License-GPLv3-8B5CF6?style=flat-square" alt="GPLv3" />
-    </a>
-  </p>
-</div>
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/csmunozgonzalez/ordivo">
+        <img src="https://raw.githubusercontent.com/csmunozgonzalez/ordivo/main/docs/assets/social-preview.png" alt="Ordivo — Local-First Native macOS File Organizer" width="100%" />
+      </a>
+      <br/><br/>
+      <a href="https://github.com/csmunozgonzalez/ordivo"><strong>Ordivo</strong></a> — Local-first macOS file organizer with 0-token ML, Vision OCR, Core ML SFace &amp; MCP server (Universal, EN/ES, GPLv3).
+      <br/><br/>
+      <a href="https://github.com/csmunozgonzalez/ordivo/stargazers"><img src="https://img.shields.io/github/stars/csmunozgonzalez/ordivo?style=flat-square&color=FFB340&label=Stars" alt="Ordivo Stars" /></a>
+      <a href="https://github.com/csmunozgonzalez/ordivo/releases/latest"><img src="https://img.shields.io/github/v/release/csmunozgonzalez/ordivo?style=flat-square&color=22D3EE&label=Release" alt="Ordivo Release" /></a>
+      <a href="https://github.com/csmunozgonzalez/ordivo/releases"><img src="https://img.shields.io/github/downloads/csmunozgonzalez/ordivo/total?style=flat-square&color=34C759&label=Downloads" alt="Ordivo Downloads" /></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/csmunozgonzalez/touchbar-studio">
+        <img src="https://raw.githubusercontent.com/csmunozgonzalez/touchbar-studio/main/docs/assets/social-preview.png" alt="TouchBar Studio — Native macOS Touch Bar Control Center" width="100%" />
+      </a>
+      <br/><br/>
+      <a href="https://github.com/csmunozgonzalez/touchbar-studio"><strong>TouchBar Studio</strong></a> — Featured in <a href="https://github.com/jaywcjlove/awesome-mac">awesome-mac</a> &amp; <a href="https://github.com/jaywcjlove/awesome-swift-macos-apps">awesome-swift-macos-apps</a> (Universal, EN/ES, GPLv3).
+      <br/><br/>
+      <a href="https://github.com/csmunozgonzalez/touchbar-studio/stargazers"><img src="https://img.shields.io/github/stars/csmunozgonzalez/touchbar-studio?style=flat-square&color=FFB340&label=Stars" alt="TouchBar Studio Stars" /></a>
+      <a href="https://github.com/csmunozgonzalez/touchbar-studio/releases/latest"><img src="https://img.shields.io/github/v/release/csmunozgonzalez/touchbar-studio?style=flat-square&color=007AFF&label=Release" alt="TouchBar Studio Release" /></a>
+      <a href="https://github.com/csmunozgonzalez/touchbar-studio/releases"><img src="https://img.shields.io/github/downloads/csmunozgonzalez/touchbar-studio/total?style=flat-square&color=34C759&label=Downloads" alt="TouchBar Studio Downloads" /></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
