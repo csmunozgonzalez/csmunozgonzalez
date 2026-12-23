@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/header.svg" alt="Cristian Muñoz González — Software Engineer, AI Systems Builder & Technical Consultant" width="100%" />
+  <img src="assets/header.svg" alt="Cristian Muñoz González — Founder, Software Engineer &amp; AI Systems Builder" width="100%" />
 
   <br/>
   <br/>
@@ -14,6 +14,9 @@
     <a href="https://www.linkedin.com/in/cristian-mu%C3%B1oz-gonz%C3%A1lez/">
       <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
+    <a href="https://x.com/cristianstive47">
+      <img src="https://img.shields.io/badge/X-%40cristianstive47-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+    </a>
     <a href="https://www.reddit.com/user/CancelLost8110/">
       <img src="https://img.shields.io/badge/Reddit-u%2FCancelLost8110-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit" />
     </a>
@@ -25,9 +28,9 @@
 
 ---
 
-### 👨‍💻 Software Engineer & AI Systems Builder
+### 👨‍💻 Founder, Software Engineer & AI Systems Builder
 
-I'm a **Software Engineer**, **AI Systems Builder**, and **Technical Consultant** based in **Colombia** — designing and shipping production software across **multi-model AI architectures**, **native macOS apps**, **full-stack web platforms**, and **operational automation**.
+I'm a **Founder**, **Software Engineer**, **AI Systems Builder**, and **Technical Consultant** based in **Colombia** — designing and shipping production software across **multi-model AI architectures**, **native macOS apps**, **full-stack web platforms**, and **operational automation**.
 
 - 🏗️ **30+ repositories & shipped systems** spanning autonomous AI workflows, native Apple software, SaaS backends, digital wallet integrations, and internal tooling (most commercial repositories remain private).
 - 🍎 Obsessed with **Apple-grade native UX**, clean zero-bloat architecture, automated testing, and reliable systems built for real-world production.
