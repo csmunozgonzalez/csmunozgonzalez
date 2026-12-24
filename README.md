@@ -11,7 +11,7 @@
     <a href="https://soursop-ia.com">
       <img src="https://img.shields.io/badge/Soursop_OS-soursop--ia.com-8B5CF6?style=for-the-badge&logo=sparkles&logoColor=white" alt="Soursop OS" />
     </a>
-    <a href="https://www.linkedin.com/in/cristian-mu%C3%B1oz-gonz%C3%A1lez/">
+    <a href="https://www.linkedin.com/in/cristianmunozgonzalez/">
       <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="https://x.com/cristianstive47">
